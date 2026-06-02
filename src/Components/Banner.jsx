@@ -1,4 +1,4 @@
-import React, { lazy } from 'react'
+import React from 'react'
 import Layer1 from '../images/layer 1.png'
 import Button from './Button'
 import Cube1 from './../images/Cube.png'

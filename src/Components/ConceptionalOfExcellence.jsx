@@ -1,7 +1,6 @@
 import React from 'react'
 import frame from '../images/1 (7) 1.png'
 import Button from './Button'
-import Headings from './Headings'
 
 function ConceptionalOfExcellence() {
     return (
