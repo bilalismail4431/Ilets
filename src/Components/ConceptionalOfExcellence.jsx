@@ -17,7 +17,7 @@ function ConceptionalOfExcellence() {
                     </div>
                 </div>
                 <div className='w-6/12'>
-                    <img src={frame} alt="image" className='w-8/12 float-left ml-[9rem] mt-6' />
+                    <img src={frame} alt="frame" className='w-8/12 float-left ml-[9rem] mt-6' />
                 </div>
             </div>
         </>
